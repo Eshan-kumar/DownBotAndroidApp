@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.DownBot" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/downbot_forest</item>
+        <item name="colorOnPrimary">@color/downbot_on_forest</item>
+        <item name="colorPrimaryContainer">@color/downbot_sage</item>
+        <item name="colorOnPrimaryContainer">@color/downbot_forest</item>
+        <item name="colorSecondary">@color/downbot_muted</item>
+        <item name="colorOnSecondary">@color/downbot_surface</item>
+        <item name="colorSurface">@color/downbot_surface</item>
+        <item name="colorOnSurface">@color/downbot_ink</item>
+        <item name="colorSurfaceVariant">@color/downbot_field</item>
+        <item name="colorOnSurfaceVariant">@color/downbot_muted</item>
+        <item name="colorOutline">@color/downbot_field_line</item>
+        <item name="colorOutlineVariant">@color/downbot_line</item>
+        <item name="colorError">@color/downbot_error</item>
+        <item name="colorOnError">@color/downbot_surface</item>
+        <item name="colorErrorContainer">@color/downbot_error_soft</item>
+        <item name="colorOnErrorContainer">@color/downbot_error</item>
+        <item name="android:colorBackground">@color/downbot_canvas</item>
+        <item name="android:windowBackground">@color/downbot_canvas</item>
+        <item name="android:textColorPrimary">@color/downbot_ink</item>
+        <item name="android:textColorSecondary">@color/downbot_muted</item>
+        <item name="android:statusBarColor">@color/downbot_canvas</item>
+        <item name="android:navigationBarColor">@color/downbot_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

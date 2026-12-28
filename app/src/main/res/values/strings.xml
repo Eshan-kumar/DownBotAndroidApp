@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">DownBot</string>
+    <string name="brand_tagline">A calmer space to think.</string>
+    <string name="checking_session">Finding your space…</string>
+    <string name="retry_connection">Retry connection</string>
+    <string name="retry_title">Let\'s try that again.</string>
+
+    <string name="login_eyebrow">WELCOME BACK</string>
+    <string name="login_title">Sign in to DownBot</string>
+    <string name="login_subtitle">Pick up your conversations right where you left off.</string>
+    <string name="login_action">Sign in</string>
+    <string name="login_pending">Signing in…</string>
+    <string name="no_account">New to DownBot?</string>
+    <string name="create_account_link">Create an account</string>
+
+    <string name="register_eyebrow">GET STARTED</string>
+    <string name="register_title">Create your account</string>
+    <string name="register_subtitle">A little less noise. A lot more possibility.</string>
+    <string name="register_action">Create account</string>
+    <string name="register_pending">Creating account…</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="sign_in_link">Sign in</string>
+
+    <string name="hint_name">Full name</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="password_helper">8+ characters with a letter and a number</string>
+
+    <string name="account_eyebrow">YOUR PERSONAL SPACE</string>
+    <string name="account_card_title">Your account</string>
+    <string name="signed_in_badge">Signed in</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email address</string>
+    <string name="label_member_since">Member since</string>
+    <string name="refresh_profile">Refresh account details</string>
+    <string name="refreshing_profile">Refreshing…</string>
+    <string name="sign_out">Sign out</string>
+    <string name="signing_out">Signing out…</string>
+    <string name="back_to_chat">Back to conversations</string>
+</resources>

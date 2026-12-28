@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Downbot dark palette -->
+    <color name="downbot_canvas">#111412</color>
+    <color name="downbot_surface">#181D1A</color>
+    <color name="downbot_ink">#ECEFE9</color>
+    <color name="downbot_muted">#A3ADA4</color>
+    <color name="downbot_forest">#A9D1B4</color>
+    <color name="downbot_forest_hover">#C2E0CA</color>
+    <color name="downbot_on_forest">#10241A</color>
+    <color name="downbot_sage">#1C2A22</color>
+    <color name="downbot_line">#2B332E</color>
+    <color name="downbot_field">#151A17</color>
+    <color name="downbot_field_line">#39433C</color>
+    <color name="downbot_placeholder">#7D877F</color>
+    <color name="downbot_chip_line">#3D5144</color>
+    <color name="downbot_error">#F1998E</color>
+    <color name="downbot_error_soft">#2A1715</color>
+    <color name="downbot_error_line">#5A2B26</color>
+</resources>
